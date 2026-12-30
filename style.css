@@ -21,15 +21,15 @@ h1 span{color:var(--yellow);white-space:nowrap}
 #recent a{color:var(--blue);font-weight:600;display:inline-block;padding:8px 2px}
 
 main{isolation:isolate;overflow-x:clip;display:flex;flex-wrap:wrap;justify-content:center;gap:34px 44px;padding:0 16px}
-section{position:relative;display:flex;flex-direction:column;padding-bottom:26px}
+section{position:relative;max-width:100%;display:flex;flex-direction:column;padding-bottom:26px}
 section::before{content:'';position:absolute;z-index:-1;left:-100vw;right:-100vw;bottom:0;height:76px;background:linear-gradient(#6d3823 6px,var(--floor) 6px)}
 h2{position:relative;width:max-content;margin:26px auto 24px;padding:.3em .8em .25em;background:#fff;border:4px solid var(--red);color:var(--red);font:400 1.7rem/1 var(--sign)}
 h2::before,h2::after{content:'';position:absolute;bottom:calc(100% + 4px);height:22px;width:3px;background:#5d7c72}
 h2::before{left:16px}h2::after{right:16px}
-.row{flex:1;display:grid;grid-template-columns:repeat(var(--n),var(--cab));gap:var(--gap);justify-content:center}
+.row{flex:1;display:flex;flex-wrap:wrap;gap:26px var(--gap);justify-content:center}
 
 /* 오락기 */
-.cab{display:flex;flex-direction:column;color:#fff;text-decoration:none;background:var(--body);border-radius:12px 12px 4px 4px;box-shadow:inset 7px 0 0 #0003,inset -7px 0 0 #0003,0 10px 0 -2px #0005;transition:transform .16s}
+.cab{width:var(--cab);display:flex;flex-direction:column;color:#fff;text-decoration:none;background:var(--body);border-radius:12px 12px 4px 4px;box-shadow:inset 7px 0 0 #0003,inset -7px 0 0 #0003,0 10px 0 -2px #0005;transition:transform .16s}
 .marquee{margin:9px 13px 0;padding:.42em .2em .34em;border-radius:5px;background:#fff6d6;color:var(--body);text-align:center;font:400 1.5rem/1 var(--sign);white-space:nowrap}
 .crt{margin:9px 13px 0;padding:9px;border-radius:7px;background:#0d0f13}
 .crt img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:9px/12px;filter:brightness(.88);transition:filter .16s}
@@ -57,8 +57,8 @@ h2::before{left:16px}h2::after{right:16px}
   .lead{font-size:1.25rem}#recent{font-size:1.15rem}
   h2{font-size:2rem;margin-bottom:20px}
   main{display:grid;padding:0 12px}
-  .row{grid-template-columns:minmax(0,1fr);gap:26px}
-  .cab{display:grid;grid-template-columns:46% 1fr;grid-template-rows:auto auto 1fr auto}
+  .row{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+  .cab{width:auto;display:grid;grid-template-columns:46% 1fr;grid-template-rows:auto auto 1fr auto}
   .marquee{grid-column:1/-1;font-size:2rem}
   .crt{grid-row:2/4;align-self:center;margin:12px 0 12px 13px;padding:7px}
   .front{display:contents}

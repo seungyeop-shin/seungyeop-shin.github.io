@@ -27,11 +27,8 @@ function cabinet(g) {
   return a;
 }
 
-document.getElementById('hall').append(...ARCADE.map(({ genre, games }) => {
-  const s = el('section', '', el('h2', '', genre), el('div', 'row', ...games.map(cabinet)));
-  s.style.setProperty('--n', games.length);
-  return s;
-}));
+document.getElementById('hall').append(...ARCADE.map(({ genre, games }) =>
+  el('section', '', el('h2', '', genre), el('div', 'row', ...games.map(cabinet)))));
 
 const last = ARCADE.flatMap(x => x.games).find(g => g.id === memory.get());
 if (last) {
