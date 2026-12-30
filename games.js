@@ -26,6 +26,12 @@ window.ARCADE = [
     ],
   },
   {
+    genre: '리듬',
+    games: [
+      { id: 'hanttam', name: '십이지 한땀', desc: '박자에 맞춰 톡! 판을 깰 때마다 쥐 십자수가 채워집니다.', tags: ['혼자', '한 손 리듬'], url: '/rhythm-play/', img: 'img/hanttam.jpg', color: '#24599a' },
+    ],
+  },
+  {
     genre: '모험',
     games: [
       { id: 'gojang', name: '고장 되찾기', desc: '진짜 우리나라 지도를 걸으며 빼앗긴 땅을 되찾습니다.', tags: ['혼자', '시험판'], url: '/miryang-map-game/', img: 'img/gojang.jpg', color: '#5b3a8c' },
