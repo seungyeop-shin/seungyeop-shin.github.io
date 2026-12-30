@@ -20,6 +20,7 @@ window.ARCADE = [
   {
     genre: '퍼즐',
     games: [
+      { id: 'sudoku', name: '스도쿠', desc: '클래식, 대각선, 킬러, 써모. 매일 새 문제도 나옵니다.', tags: ['혼자', '숫자 퍼즐'], url: '/sudoku-play/', img: 'img/sudoku.jpg', color: '#2458c4' },
       { id: 'sipjapohwa', name: '십자포화', desc: '털실 포탄을 쏘아 열두 띠 동물 십자수를 풀어냅니다.', tags: ['혼자', '색 맞추기'], url: '/sipjapohwa-play/', img: 'img/sipjapohwa.jpg', color: '#0f7a55' },
       { id: 'mellowlines', name: '말랑한줄', desc: '한 줄로 모든 칸을 채우고 동물 인형을 모읍니다.', tags: ['혼자', '한붓그리기'], url: '/mellowlines-play/', img: 'img/mellowlines.jpg', color: '#bf4527' },
     ],
