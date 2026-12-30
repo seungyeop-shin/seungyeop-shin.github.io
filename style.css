@@ -52,13 +52,19 @@ h2::before{left:16px}h2::after{right:16px}
 }
 .cab:active .go{background:var(--yellow)}
 
+/* 휴대폰: 한 줄에 한 대, 화면은 왼쪽 설명은 오른쪽 */
 @media(max-width:560px){
-  :root{--gap:12px}
+  .lead{font-size:1.25rem}#recent{font-size:1.15rem}
+  h2{font-size:2rem;margin-bottom:20px}
   main{display:grid;padding:0 12px}
-  .row{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .row .cab:only-child{grid-column:1/-1;width:min(100%,250px);justify-self:center}
-  .marquee{margin-inline:9px;font-size:1.3rem}.crt{margin-inline:9px;padding:6px}
-  .panel{padding-inline:15px;gap:7px}.key{width:14px;height:14px}
-  .front{padding:12px 14px 14px}.desc{font-size:.92rem}
+  .row{grid-template-columns:minmax(0,1fr);gap:26px}
+  .cab{display:grid;grid-template-columns:46% 1fr;grid-template-rows:auto auto 1fr auto}
+  .marquee{grid-column:1/-1;font-size:2rem}
+  .crt{grid-row:2/4;align-self:center;margin:12px 0 12px 13px;padding:7px}
+  .front{display:contents}
+  .desc{margin:12px 18px 0 14px;font-size:1.18rem;line-height:1.4}
+  .tags{margin:6px 18px 12px 14px;font-size:1.05rem}
+  .panel{grid-area:4/1/5/-1;margin:0;padding:22px 54% 16px 26px;border-bottom:0;border-radius:0 0 4px 4px}
+  .go{grid-area:4/2;align-self:center;margin:0 18px 0 14px;padding:.5em;font-size:1.25rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.cab:hover{transform:none}}
